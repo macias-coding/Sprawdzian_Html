@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Wykonał HUBA – formularz</title>
+    <meta name="author" content="Maciej Huba">
+    <!-- Podstrona formularza – Autor: Maciej Huba, data: 23.11.2025 -->
+</head>
+<body bgcolor="#FFFFFF">
+
+<h1 align="center">Formularz zamówienia – Hurtownia Komputerowa HUBA</h1>
+
+<form action="mailto:twoj_mail@przyklad.pl" method="post" enctype="text/plain">
+    <p>
+        Imię i nazwisko:<br>
+        <input type="text" name="imie_nazwisko" size="40">
+    </p>
+    <p>
+        Adres e-mail:<br>
+        <input type="text" name="email" size="40">
+    </p>
+    <p>
+        Temat zamówienia:<br>
+        <input type="text" name="temat" size="60">
+    </p>
+    <p>
+        Treść zamówienia:<br>
+        <textarea name="tresc" rows="6" cols="60"></textarea>
+    </p>
+    <p>
+        Rodzaj klienta:<br>
+        <input type="radio" name="rodzaj" value="sklep"> Sklep<br>
+        <input type="radio" name="rodzaj" value="firma"> Firma<br>
+        <input type="radio" name="rodzaj" value="osoba_prywatna"> Osoba prywatna
+    </p>
+    <p>
+        Interesujące Cię produkty:<br>
+        <input type="checkbox" name="produkt1" value="komputery"> Komputery<br>
+        <input type="checkbox" name="produkt2" value="laptopy"> Laptopy<br>
+        <input type="checkbox" name="produkt3" value="akcesoria"> Akcesoria<br>
+        <input type="checkbox" name="produkt4" value="oprogramowanie"> Oprogramowanie
+    </p>
+    <p>
+        <input type="submit" value="Wyślij zamówienie">
+        <input type="reset" value="Wyczyść formularz">
+    </p>
+</form>
+
+<p>
+    <a href="index.html">Powrót do strony głównej</a> |
+    <a href="menu_huba.html">Powrót do strony menu</a>
+</p>
+
+<p align="right">© Maciej Huba</p>
+
+</body>
+</html>
